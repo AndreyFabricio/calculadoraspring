@@ -1,0 +1,15 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+calculadoraspring,org.example.calculadoraspring.security,JwtAuthenticationFilter,0,67,0,4,0,20,0,4,0,2
+calculadoraspring,org.example.calculadoraspring.security,SecurityConfig,0,60,0,0,0,20,0,3,0,3
+calculadoraspring,org.example.calculadoraspring.security,JwtUtil,0,53,0,0,0,17,0,4,0,4
+calculadoraspring,org.example.calculadoraspring.service,CalculadoraService,0,126,0,12,0,20,0,9,0,3
+calculadoraspring,org.example.calculadoraspring.service,AutenticacaoService,0,29,0,0,0,8,0,2,0,2
+calculadoraspring,org.example.calculadoraspring.controller,CalcularController,0,12,0,0,0,4,0,2,0,2
+calculadoraspring,org.example.calculadoraspring.controller,AutenticarController,0,12,0,0,0,4,0,2,0,2
+calculadoraspring,org.example.calculadoraspring.exception,GlobalExceptionHandler,0,64,0,0,0,12,0,7,0,7
+calculadoraspring,org.example.calculadoraspring.exception,BusinessException,0,4,0,0,0,2,0,1,0,1
+calculadoraspring,org.example.calculadoraspring.exception,DivisaoPorZeroException,0,4,0,0,0,2,0,1,0,1
+calculadoraspring,org.example.calculadoraspring.enums,Operacao,0,164,0,6,0,21,0,13,0,10
+calculadoraspring,org.example.calculadoraspring.dto,AutenticarResponse,0,12,0,0,0,5,0,1,0,1
+calculadoraspring,org.example.calculadoraspring.dto,ErroResponse,0,15,0,0,0,6,0,1,0,1
+calculadoraspring,org.example.calculadoraspring.dto,CalcularResponse,0,18,0,0,0,7,0,1,0,1

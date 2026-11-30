@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: org.example.calculadoraspring.ApiIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.625 s - in org.example.calculadoraspring.ApiIntegrationTest

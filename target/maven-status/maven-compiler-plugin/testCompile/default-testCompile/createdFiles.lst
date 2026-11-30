@@ -1,0 +1,10 @@
+org\example\calculadoraspring\controller\CalcularControllerTest.class
+org\example\calculadoraspring\enums\OperacaoTest.class
+org\example\calculadoraspring\security\JwtUtilTest.class
+org\example\calculadoraspring\ApiIntegrationTest.class
+org\example\calculadoraspring\service\CalculadoraServiceTest.class
+org\example\calculadoraspring\controller\AutenticarControllerTest.class
+org\example\calculadoraspring\CalculadoraspringApplicationTests.class
+org\example\calculadoraspring\service\AutenticacaoServiceTest.class
+org\example\calculadoraspring\exception\GlobalExceptionHandlerTest.class
+org\example\calculadoraspring\security\JwtAuthenticationFilterTest.class

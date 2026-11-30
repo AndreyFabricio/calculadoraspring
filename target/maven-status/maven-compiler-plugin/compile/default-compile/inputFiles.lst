@@ -1,0 +1,17 @@
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\CalculadoraspringApplication.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\security\JwtAuthenticationFilter.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\controller\AutenticarController.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\service\AutenticacaoService.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\dto\AutenticarRequest.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\dto\CalcularRequest.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\enums\Operacao.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\exception\BusinessException.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\exception\GlobalExceptionHandler.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\dto\AutenticarResponse.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\controller\CalcularController.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\dto\ErroResponse.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\security\SecurityConfig.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\dto\CalcularResponse.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\exception\DivisaoPorZeroException.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\service\CalculadoraService.java
+C:\calculadoraspring\calculadoraspring\src\main\java\org\example\calculadoraspring\security\JwtUtil.java

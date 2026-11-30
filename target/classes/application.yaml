@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: calculadoraspring
+
+jwt:
+  secret: "segredo-para-jwt-1234567890-abcdefghijk"
+  expiracao-minutos: 10
+
+server:
+  port: 8042

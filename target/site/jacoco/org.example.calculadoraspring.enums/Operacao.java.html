@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="pt"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Operacao.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">calculadoraspring</a> &gt; <a href="index.source.html" class="el_package">org.example.calculadoraspring.enums</a> &gt; <span class="el_source">Operacao.java</span></div><h1>Operacao.java</h1><pre class="source lang-java linenums">package org.example.calculadoraspring.enums;
+
+import java.util.function.DoubleBinaryOperator;
+
+/**
+ * Operações suportadas pela calculadora.
+ * &lt;p&gt;
+ * O código numérico mantém compatibilidade com o campo {@code opt} do request.
+ */
+<span class="fc" id="L10">public enum Operacao {</span>
+
+<span class="fc" id="L12">    VALIDAR(0, &quot;validação&quot;, null, null),</span>
+<span class="fc" id="L13">    SOMA(1, &quot;soma&quot;, &quot;+&quot;, (a, b) -&gt; a + b),</span>
+<span class="fc" id="L14">    SUBTRACAO(2, &quot;subtração&quot;, &quot;-&quot;, (a, b) -&gt; a - b),</span>
+<span class="fc" id="L15">    MULTIPLICACAO(3, &quot;multiplicação&quot;, &quot;*&quot;, (a, b) -&gt; a * b),</span>
+<span class="fc" id="L16">    DIVISAO(4, &quot;divisão&quot;, &quot;/&quot;, (a, b) -&gt; a / b);</span>
+
+    private final int codigo;
+    private final String descricao;
+    private final String simbolo;
+    private final DoubleBinaryOperator operador;
+
+<span class="fc" id="L23">    Operacao(int codigo, String descricao, String simbolo, DoubleBinaryOperator operador) {</span>
+<span class="fc" id="L24">        this.codigo = codigo;</span>
+<span class="fc" id="L25">        this.descricao = descricao;</span>
+<span class="fc" id="L26">        this.simbolo = simbolo;</span>
+<span class="fc" id="L27">        this.operador = operador;</span>
+<span class="fc" id="L28">    }</span>
+
+    public String getDescricao() {
+<span class="fc" id="L31">        return descricao;</span>
+    }
+
+    public String getSimbolo() {
+<span class="fc" id="L35">        return simbolo;</span>
+    }
+
+    /**
+     * Executa a operação aritmética. Não deve ser chamada para {@link #VALIDAR}.
+     */
+    public Double aplicar(Double a, Double b) {
+<span class="fc" id="L42">        return operador.applyAsDouble(a, b);</span>
+    }
+
+    /**
+     * Converte o código numérico do request na operação correspondente.
+     *
+     * @throws IllegalArgumentException se o código for nulo ou não mapear nenhuma operação
+     */
+    public static Operacao fromCodigo(Integer codigo) {
+<span class="fc bfc" id="L51" title="All 2 branches covered.">        if (codigo == null) {</span>
+<span class="fc" id="L52">            throw new IllegalArgumentException(&quot;Operação não pode ser nula.&quot;);</span>
+        }
+<span class="fc bfc" id="L54" title="All 2 branches covered.">        for (Operacao operacao : values()) {</span>
+<span class="fc bfc" id="L55" title="All 2 branches covered.">            if (operacao.codigo == codigo) {</span>
+<span class="fc" id="L56">                return operacao;</span>
+            }
+        }
+<span class="fc" id="L59">        throw new IllegalArgumentException(&quot;Operação inválida: &quot; + codigo);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

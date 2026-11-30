@@ -1,0 +1,17 @@
+org\example\calculadoraspring\exception\BusinessException.class
+org\example\calculadoraspring\enums\Operacao.class
+org\example\calculadoraspring\exception\GlobalExceptionHandler.class
+org\example\calculadoraspring\dto\CalcularRequest.class
+org\example\calculadoraspring\security\SecurityConfig.class
+org\example\calculadoraspring\security\JwtUtil.class
+org\example\calculadoraspring\security\JwtAuthenticationFilter.class
+org\example\calculadoraspring\controller\AutenticarController.class
+org\example\calculadoraspring\service\CalculadoraService.class
+org\example\calculadoraspring\dto\ErroResponse.class
+org\example\calculadoraspring\exception\DivisaoPorZeroException.class
+org\example\calculadoraspring\CalculadoraspringApplication.class
+org\example\calculadoraspring\controller\CalcularController.class
+org\example\calculadoraspring\dto\AutenticarResponse.class
+org\example\calculadoraspring\dto\AutenticarRequest.class
+org\example\calculadoraspring\dto\CalcularResponse.class
+org\example\calculadoraspring\service\AutenticacaoService.class
