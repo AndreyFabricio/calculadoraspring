@@ -3,8 +3,8 @@
 Especificações para ajustes no projeto. 
 
 Cada item é independente e deve
-ser implementado em uma **nova branch** (ou em um **fork**) com testes e cobertura (JaCoCo
-≥ 95%) mantidos antes do merge.
+ser implementado em um novo commit feito em uma **nova branch** (ou em um **fork**) com testes e cobertura (JaCoCo
+≥ 95%) mantidos.
 
 ## Como contribuir
 
