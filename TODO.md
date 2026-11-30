@@ -17,14 +17,17 @@ ser implementado em um novo commit feito em uma **nova branch** (ou em um **fork
 ## Tarefas
 
 ### 1. `POST /autenticar` -> parâmetro opcional `lembrar`
-- Aceitar no JSON o campo opcional `lembrar` com os valores `"Sim"` ou `"Não"` (padrão `"Não"`).
+- Adicionar ao JSON o campo opcional `lembrar` com os valores `"Sim"` ou `"Não"` (padrão `"Não"`).
 - Se `lembrar = "Sim"`, o token JWT retornado deve ter validade de **24 horas**.
 - Caso contrário, manter a validade atual (10 minutos).
+- Ex: `{ "usuario": "user", "senha": "senha", "lembrar": "Não" }` -> 10 minutos
+- Ex: `{ "usuario": "user", "senha": "senha", "lembrar": "Sim" }` -> 24 horas
 
 ### 2. `POST /api/calcular` -> parâmetro opcional `decimais`
-- Aceitar no JSON o campo opcional `decimais`, com o número máximo de casas decimais desejado
+- Adicionar ao JSON o campo opcional `decimais`, com o número máximo de casas decimais desejado
   para o resultado retornado pela API.
 - Aplicar arredondamento no `resultado` conforme esse limite.
+- Ex: Requisição -> `{ "valor1": 1, "valor2": 3, "opt": 4, "decimais": 2 }` Resultado -> `{ "resultado": 0.33 }`
 
 ### 3. `CalcularRequest` -> terceiro valor opcional `valor3`
 - Adicionar o campo opcional `valor3` a `CalcularRequest` (sem tornar os demais comportamentos
@@ -48,7 +51,7 @@ ser implementado em um novo commit feito em uma **nova branch** (ou em um **fork
 - Ex: `{ "palavra": "Casa" }` -> `{ "resultado": 31191 }` (C=3, A=1, S=19, A=1).
 
 ### 8. `POST /api/calcular-letras` -> parâmetro `cifra`
-- Aceitar o parâmetro `cifra` com `"Sim"` ou `"Não"` (padrão `"Não"`).
+- Adicionar ao JSON o parâmetro `cifra` com `"Sim"` ou `"Não"` (padrão `"Não"`).
 - Se `cifra = "Sim"`, deslocar cada letra **3 posições à direita** no alfabeto antes de
   calcular o número.
 - Ex: `{ "palavra": "Casa", "cifra": "Sim" }` -> `{ "resultado": 64224 }` (F=6, D=4, V=22, D=4).
