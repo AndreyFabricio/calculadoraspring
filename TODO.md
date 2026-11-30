@@ -35,7 +35,8 @@ ser implementado em um novo commit feito em uma **nova branch** (ou em um **fork
 
 ### 4. Resposta opcional sem casas decimais
 - Permitir que o resultado seja retornado como inteiro quando aplicável.
-- Ex: `"Resultado: 3.333"` deve virar `"Resultado: 3"`.
+- Ex: Requisição -> `{ "valor1": 1, "valor2": 3, "opt": 4, "decimais": 0 }` Resultado -> `{ "resultado": 0 }` 
+- Ex: Requisição -> `{ "valor1": 10, "valor2": 3, "opt": 4, "decimais": 0 }` Resultado -> `{ "resultado": 3 }`
 
 ### 5. Nova operação `5` -> potenciação
 - Adicionar a operação `opt = 5`: `valor1` elevado a `valor2`.
