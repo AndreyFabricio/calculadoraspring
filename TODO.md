@@ -9,8 +9,8 @@ ser implementado em um novo commit feito em uma **nova branch** (ou em um **fork
 ## Como contribuir
 
 - Crie sempre uma nova branch a partir da `main` (ex: `feature/autenticar-lembrar`) ou faça um fork.
-- Não commit direto na `main`; abra um PR/MR para revisão.
-- Mantenha os testes existentes verdes e adicione testes para a nova funcionalidade.
+- Não faça commits direto na `main`; abra um PR/MR para revisão.
+- Mantenha os testes existentes verdes e adicione testes para as novas funcionalidades.
 - Siga a divisão de camadas atual: `controller` (web), `service` (negócio), `dto`,
   `exception` e `enums`.
 
